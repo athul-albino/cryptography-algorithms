@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.pem
+*.key
+encrypted.b64
+decrypted.txt
+work/
+outputs/
